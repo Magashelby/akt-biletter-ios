@@ -161,7 +161,7 @@
       "color": "#5E5CE6",
       "shortTip": "Фон Нейман схемасы, жүйелік/қолданбалы ПҚ, 2-ге бөлу ережесі",
       "audio": "audio/blocks/block_2.mp3",
-      "duration": 317.554,
+      "duration": 332.0,
       "qaIds": [
         "q03_1",
         "q05_2",
@@ -177,48 +177,48 @@
           "thinkStart": 5.62,
           "thinkEnd": 15.62,
           "aStart": 16.47,
-          "aEnd": 59.694,
-          "end": 61.194
+          "aEnd": 64.15,
+          "end": 65.65
         },
         {
           "qaId": "q05_2",
-          "qStart": 61.194,
-          "qEnd": 65.778,
-          "thinkStart": 66.628,
-          "thinkEnd": 76.628,
-          "aStart": 77.478,
-          "aEnd": 119.808,
-          "end": 121.308
+          "qStart": 65.65,
+          "qEnd": 70.34,
+          "thinkStart": 71.19,
+          "thinkEnd": 81.19,
+          "aStart": 82.04,
+          "aEnd": 124.37,
+          "end": 125.87
         },
         {
           "qaId": "q07_1",
-          "qStart": 121.308,
-          "qEnd": 131.028,
-          "thinkStart": 131.878,
-          "thinkEnd": 141.878,
-          "aStart": 142.728,
-          "aEnd": 186.216,
-          "end": 187.716
+          "qStart": 125.87,
+          "qEnd": 136.42,
+          "thinkStart": 137.27,
+          "thinkEnd": 147.27,
+          "aStart": 148.12,
+          "aEnd": 197.34,
+          "end": 198.84
         },
         {
           "qaId": "q10_1",
-          "qStart": 187.716,
-          "qEnd": 194.82,
-          "thinkStart": 195.67,
-          "thinkEnd": 205.67,
-          "aStart": 206.52,
-          "aEnd": 248.184,
-          "end": 249.684
+          "qStart": 198.84,
+          "qEnd": 205.88,
+          "thinkStart": 206.73,
+          "thinkEnd": 216.73,
+          "aStart": 217.58,
+          "aEnd": 262.63,
+          "end": 264.13
         },
         {
           "qaId": "q17_1",
-          "qStart": 249.684,
-          "qEnd": 257.064,
-          "thinkStart": 257.914,
-          "thinkEnd": 267.914,
-          "aStart": 268.764,
-          "aEnd": 317.554,
-          "end": 317.554
+          "qStart": 264.13,
+          "qEnd": 271.51,
+          "thinkStart": 272.36,
+          "thinkEnd": 282.36,
+          "aStart": 283.21,
+          "aEnd": 332.0,
+          "end": 332.0
         }
       ]
     },
@@ -230,7 +230,7 @@
       "color": "#30D158",
       "shortTip": "Word кесте, Excel формула/диаграмма, желілік қауіпсіздік",
       "audio": "audio/blocks/block_3.mp3",
-      "duration": 291.732,
+      "duration": 299.06,
       "qaIds": [
         "q08_1",
         "q09_1",
@@ -242,52 +242,52 @@
         {
           "qaId": "q08_1",
           "qStart": 0.0,
-          "qEnd": 4.752,
-          "thinkStart": 5.602,
-          "thinkEnd": 15.602,
-          "aStart": 16.452,
-          "aEnd": 55.068,
-          "end": 56.568
+          "qEnd": 4.36,
+          "thinkStart": 5.21,
+          "thinkEnd": 15.21,
+          "aStart": 16.06,
+          "aEnd": 58.95,
+          "end": 60.45
         },
         {
           "qaId": "q09_1",
-          "qStart": 56.568,
-          "qEnd": 61.32,
-          "thinkStart": 62.17,
-          "thinkEnd": 72.17,
-          "aStart": 73.02,
-          "aEnd": 111.492,
-          "end": 112.992
+          "qStart": 60.45,
+          "qEnd": 65.05,
+          "thinkStart": 65.9,
+          "thinkEnd": 75.9,
+          "aStart": 76.75,
+          "aEnd": 120.35,
+          "end": 121.85
         },
         {
           "qaId": "q14_2",
-          "qStart": 112.992,
-          "qEnd": 118.176,
-          "thinkStart": 119.026,
-          "thinkEnd": 129.026,
-          "aStart": 129.876,
-          "aEnd": 168.852,
-          "end": 170.352
+          "qStart": 121.85,
+          "qEnd": 127.67,
+          "thinkStart": 128.52,
+          "thinkEnd": 138.52,
+          "aStart": 139.37,
+          "aEnd": 178.35,
+          "end": 179.85
         },
         {
           "qaId": "q15_1",
-          "qStart": 170.352,
-          "qEnd": 174.576,
-          "thinkStart": 175.426,
-          "thinkEnd": 185.426,
-          "aStart": 186.276,
-          "aEnd": 226.572,
-          "end": 228.072
+          "qStart": 179.85,
+          "qEnd": 183.19,
+          "thinkStart": 184.04,
+          "thinkEnd": 194.04,
+          "aStart": 194.89,
+          "aEnd": 235.8,
+          "end": 237.3
         },
         {
           "qaId": "q18_1",
-          "qStart": 228.072,
-          "qEnd": 235.008,
-          "thinkStart": 235.858,
-          "thinkEnd": 245.858,
-          "aStart": 246.708,
-          "aEnd": 291.732,
-          "end": 291.732
+          "qStart": 237.3,
+          "qEnd": 244.14,
+          "thinkStart": 244.99,
+          "thinkEnd": 254.99,
+          "aStart": 255.84,
+          "aEnd": 299.06,
+          "end": 299.06
         }
       ]
     },
@@ -299,7 +299,7 @@
       "color": "#FF9F0A",
       "shortTip": "СанПиН нормалары, 60–70 см қашықтық, электр қауіпсіздігі",
       "audio": "audio/blocks/block_4.mp3",
-      "duration": 117.486,
+      "duration": 116.86,
       "qaIds": [
         "q04_2",
         "q21_1"
@@ -308,22 +308,22 @@
         {
           "qaId": "q04_2",
           "qStart": 0.0,
-          "qEnd": 5.496,
-          "thinkStart": 6.346,
-          "thinkEnd": 16.346,
-          "aStart": 17.196,
-          "aEnd": 58.14,
-          "end": 59.64
+          "qEnd": 5.77,
+          "thinkStart": 6.62,
+          "thinkEnd": 16.62,
+          "aStart": 17.47,
+          "aEnd": 58.2,
+          "end": 59.7
         },
         {
           "qaId": "q21_1",
-          "qStart": 59.64,
-          "qEnd": 64.296,
-          "thinkStart": 65.146,
-          "thinkEnd": 75.146,
-          "aStart": 75.996,
-          "aEnd": 117.486,
-          "end": 117.486
+          "qStart": 59.7,
+          "qEnd": 63.67,
+          "thinkStart": 64.52,
+          "thinkEnd": 74.52,
+          "aStart": 75.37,
+          "aEnd": 116.86,
+          "end": 116.86
         }
       ]
     },
@@ -335,7 +335,7 @@
       "color": "#FF375F",
       "shortTip": "А-Т-Қ тексеру түрлері, критерий + дескриптор + балл",
       "audio": "audio/blocks/block_5.mp3",
-      "duration": 243.732,
+      "duration": 245.36,
       "qaIds": [
         "q06_1",
         "q22_2",
@@ -346,42 +346,42 @@
         {
           "qaId": "q06_1",
           "qStart": 0.0,
-          "qEnd": 8.472,
-          "thinkStart": 9.322,
-          "thinkEnd": 19.322,
-          "aStart": 20.172,
-          "aEnd": 64.5,
-          "end": 66.0
+          "qEnd": 9.56,
+          "thinkStart": 10.41,
+          "thinkEnd": 20.41,
+          "aStart": 21.26,
+          "aEnd": 66.51,
+          "end": 68.01
         },
         {
           "qaId": "q22_2",
-          "qStart": 66.0,
-          "qEnd": 71.328,
-          "thinkStart": 72.178,
-          "thinkEnd": 82.178,
-          "aStart": 83.028,
-          "aEnd": 123.924,
-          "end": 125.424
+          "qStart": 68.01,
+          "qEnd": 73.13,
+          "thinkStart": 73.98,
+          "thinkEnd": 83.98,
+          "aStart": 84.83,
+          "aEnd": 125.12,
+          "end": 126.62
         },
         {
           "qaId": "q23_2",
-          "qStart": 125.424,
-          "qEnd": 132.264,
-          "thinkStart": 133.114,
-          "thinkEnd": 143.114,
-          "aStart": 143.964,
-          "aEnd": 183.444,
-          "end": 184.944
+          "qStart": 126.62,
+          "qEnd": 133.33,
+          "thinkStart": 134.18,
+          "thinkEnd": 144.18,
+          "aStart": 145.03,
+          "aEnd": 183.5,
+          "end": 185.0
         },
         {
           "qaId": "q24_1",
-          "qStart": 184.944,
-          "qEnd": 190.224,
-          "thinkStart": 191.074,
-          "thinkEnd": 201.074,
-          "aStart": 201.924,
-          "aEnd": 243.732,
-          "end": 243.732
+          "qStart": 185.0,
+          "qEnd": 190.52,
+          "thinkStart": 191.37,
+          "thinkEnd": 201.37,
+          "aStart": 202.22,
+          "aEnd": 245.36,
+          "end": 245.36
         }
       ]
     },
@@ -393,7 +393,7 @@
       "color": "#64D2FF",
       "shortTip": "Сабақ кезеңдері, сөздік-көрнекі-практикалық әдістер, ОӘК",
       "audio": "audio/blocks/block_6.mp3",
-      "duration": 373.452,
+      "duration": 379.81,
       "qaIds": [
         "q03_2",
         "q09_2",
@@ -406,62 +406,62 @@
         {
           "qaId": "q03_2",
           "qStart": 0.0,
-          "qEnd": 5.904,
-          "thinkStart": 6.754,
-          "thinkEnd": 16.754,
-          "aStart": 17.604,
-          "aEnd": 61.548,
-          "end": 63.048
+          "qEnd": 6.05,
+          "thinkStart": 6.9,
+          "thinkEnd": 16.9,
+          "aStart": 17.75,
+          "aEnd": 61.61,
+          "end": 63.11
         },
         {
           "qaId": "q09_2",
-          "qStart": 63.048,
-          "qEnd": 67.704,
-          "thinkStart": 68.554,
-          "thinkEnd": 78.554,
-          "aStart": 79.404,
-          "aEnd": 126.108,
-          "end": 127.608
+          "qStart": 63.11,
+          "qEnd": 67.78,
+          "thinkStart": 68.63,
+          "thinkEnd": 78.63,
+          "aStart": 79.48,
+          "aEnd": 127.77,
+          "end": 129.27
         },
         {
           "qaId": "q13_1",
-          "qStart": 127.608,
-          "qEnd": 134.112,
-          "thinkStart": 134.962,
-          "thinkEnd": 144.962,
-          "aStart": 145.812,
-          "aEnd": 189.708,
-          "end": 191.208
+          "qStart": 129.27,
+          "qEnd": 135.03,
+          "thinkStart": 135.88,
+          "thinkEnd": 145.88,
+          "aStart": 146.73,
+          "aEnd": 188.84,
+          "end": 190.34
         },
         {
           "qaId": "q19_1",
-          "qStart": 191.208,
-          "qEnd": 198.552,
-          "thinkStart": 199.402,
-          "thinkEnd": 209.402,
-          "aStart": 210.252,
-          "aEnd": 256.98,
-          "end": 258.48
+          "qStart": 190.34,
+          "qEnd": 198.01,
+          "thinkStart": 198.86,
+          "thinkEnd": 208.86,
+          "aStart": 209.71,
+          "aEnd": 254.01,
+          "end": 255.51
         },
         {
           "qaId": "q20_2",
-          "qStart": 258.48,
-          "qEnd": 262.968,
-          "thinkStart": 263.818,
-          "thinkEnd": 273.818,
-          "aStart": 274.668,
-          "aEnd": 314.58,
-          "end": 316.08
+          "qStart": 255.51,
+          "qEnd": 259.55,
+          "thinkStart": 260.4,
+          "thinkEnd": 270.4,
+          "aStart": 271.25,
+          "aEnd": 313.94,
+          "end": 315.44
         },
         {
           "qaId": "q22_1",
-          "qStart": 316.08,
-          "qEnd": 320.76,
-          "thinkStart": 321.61,
-          "thinkEnd": 331.61,
-          "aStart": 332.46,
-          "aEnd": 373.452,
-          "end": 373.452
+          "qStart": 315.44,
+          "qEnd": 319.68,
+          "thinkStart": 320.53,
+          "thinkEnd": 330.53,
+          "aStart": 331.38,
+          "aEnd": 379.81,
+          "end": 379.81
         }
       ]
     },
@@ -473,7 +473,7 @@
       "color": "#BF5AF2",
       "shortTip": "Спиральді қағидат, бастауыш 1–4 сынып, 3 мақсат (білім-дамыту-тәрбие)",
       "audio": "audio/blocks/block_7.mp3",
-      "duration": 412.5,
+      "duration": 435.3,
       "qaIds": [
         "q02_1",
         "q02_2",
@@ -487,72 +487,72 @@
         {
           "qaId": "q02_1",
           "qStart": 0.0,
-          "qEnd": 5.904,
-          "thinkStart": 6.754,
-          "thinkEnd": 16.754,
-          "aStart": 17.604,
-          "aEnd": 57.684,
-          "end": 59.184
+          "qEnd": 5.8,
+          "thinkStart": 6.65,
+          "thinkEnd": 16.65,
+          "aStart": 17.5,
+          "aEnd": 62.3,
+          "end": 63.8
         },
         {
           "qaId": "q02_2",
-          "qStart": 59.184,
-          "qEnd": 65.904,
-          "thinkStart": 66.754,
-          "thinkEnd": 76.754,
-          "aStart": 77.604,
-          "aEnd": 118.212,
-          "end": 119.712
+          "qStart": 63.8,
+          "qEnd": 71.33,
+          "thinkStart": 72.18,
+          "thinkEnd": 82.18,
+          "aStart": 83.03,
+          "aEnd": 126.56,
+          "end": 128.06
         },
         {
           "qaId": "q08_2",
-          "qStart": 119.712,
-          "qEnd": 124.92,
-          "thinkStart": 125.77,
-          "thinkEnd": 135.77,
-          "aStart": 136.62,
-          "aEnd": 175.932,
-          "end": 177.432
+          "qStart": 128.06,
+          "qEnd": 133.32,
+          "thinkStart": 134.17,
+          "thinkEnd": 144.17,
+          "aStart": 145.02,
+          "aEnd": 187.91,
+          "end": 189.41
         },
         {
           "qaId": "q14_1",
-          "qStart": 177.432,
-          "qEnd": 182.688,
-          "thinkStart": 183.538,
-          "thinkEnd": 193.538,
-          "aStart": 194.388,
-          "aEnd": 235.596,
-          "end": 237.096
+          "qStart": 189.41,
+          "qEnd": 195.29,
+          "thinkStart": 196.14,
+          "thinkEnd": 206.14,
+          "aStart": 206.99,
+          "aEnd": 251.57,
+          "end": 253.07
         },
         {
           "qaId": "q20_1",
-          "qStart": 237.096,
-          "qEnd": 242.976,
-          "thinkStart": 243.826,
-          "thinkEnd": 253.826,
-          "aStart": 254.676,
-          "aEnd": 293.028,
-          "end": 294.528
+          "qStart": 253.07,
+          "qEnd": 259.78,
+          "thinkStart": 260.63,
+          "thinkEnd": 270.63,
+          "aStart": 271.48,
+          "aEnd": 311.28,
+          "end": 312.78
         },
         {
           "qaId": "q24_2",
-          "qStart": 294.528,
-          "qEnd": 300.504,
-          "thinkStart": 301.354,
-          "thinkEnd": 311.354,
-          "aStart": 312.204,
-          "aEnd": 351.54,
-          "end": 353.04
+          "qStart": 312.78,
+          "qEnd": 319.06,
+          "thinkStart": 319.91,
+          "thinkEnd": 329.91,
+          "aStart": 330.76,
+          "aEnd": 372.98,
+          "end": 374.48
         },
         {
           "qaId": "q25_1",
-          "qStart": 353.04,
-          "qEnd": 358.896,
-          "thinkStart": 359.746,
-          "thinkEnd": 369.746,
-          "aStart": 370.596,
-          "aEnd": 412.5,
-          "end": 412.5
+          "qStart": 374.48,
+          "qEnd": 380.76,
+          "thinkStart": 381.61,
+          "thinkEnd": 391.61,
+          "aStart": 392.46,
+          "aEnd": 435.3,
+          "end": 435.3
         }
       ]
     },
@@ -564,7 +564,7 @@
       "color": "#FF6B35",
       "shortTip": "Д-Ү-Б программалар, гипермәтін + интерактивтілік + дидактика",
       "audio": "audio/blocks/block_8.mp3",
-      "duration": 199.38,
+      "duration": 211.426,
       "qaIds": [
         "q04_1",
         "q05_1",
@@ -574,32 +574,32 @@
         {
           "qaId": "q04_1",
           "qStart": 0.0,
-          "qEnd": 10.2,
-          "thinkStart": 11.05,
-          "thinkEnd": 21.05,
-          "aStart": 21.9,
-          "aEnd": 70.02,
-          "end": 71.52
+          "qEnd": 10.77,
+          "thinkStart": 11.62,
+          "thinkEnd": 21.62,
+          "aStart": 22.47,
+          "aEnd": 74.81,
+          "end": 76.31
         },
         {
           "qaId": "q05_1",
-          "qStart": 71.52,
-          "qEnd": 79.152,
-          "thinkStart": 80.002,
-          "thinkEnd": 90.002,
-          "aStart": 90.852,
-          "aEnd": 134.796,
-          "end": 136.296
+          "qStart": 76.31,
+          "qEnd": 84.81,
+          "thinkStart": 85.66,
+          "thinkEnd": 95.66,
+          "aStart": 96.51,
+          "aEnd": 145.91,
+          "end": 147.41
         },
         {
           "qaId": "q11_2",
-          "qStart": 136.296,
-          "qEnd": 143.304,
-          "thinkStart": 144.154,
-          "thinkEnd": 154.154,
-          "aStart": 155.004,
-          "aEnd": 199.38,
-          "end": 199.38
+          "qStart": 147.41,
+          "qEnd": 155.35,
+          "thinkStart": 156.2,
+          "thinkEnd": 166.2,
+          "aStart": 167.05,
+          "aEnd": 211.426,
+          "end": 211.426
         }
       ]
     },
@@ -1009,7 +1009,7 @@
       "qAudio": "audio/qa/q03_1_q.mp3",
       "aAudio": "audio/qa/q03_1_a.mp3",
       "qDuration": 4.77,
-      "aDuration": 43.224
+      "aDuration": 47.68
     },
     "q17_1": {
       "id": "q17_1",
@@ -1050,8 +1050,8 @@
       "example": "ПҚ пирамидасы (төменнен жоғары):\n[Аппараттық бөлік (Hardware)]\n  ↑ [Жүйелік ПҚ: Windows / Linux + драйверлер]\n    ↑ [Қолданбалы ПҚ: Word, Excel, Chrome] & [Программалау: Python]",
       "qAudio": "audio/qa/q07_1_q.mp3",
       "aAudio": "audio/qa/q07_1_a.mp3",
-      "qDuration": 9.72,
-      "aDuration": 43.488
+      "qDuration": 10.55,
+      "aDuration": 49.22
     },
     "q10_1": {
       "id": "q10_1",
@@ -1071,8 +1071,8 @@
       "example": "Мысал 1 (10 → 2): 25₁₀\n25 ÷ 2 = 12 (қалдық 1)\n12 ÷ 2 = 6  (қалдық 0)\n 6 ÷ 2 = 3  (қалдық 0)\n 3 ÷ 2 = 1  (қалдық 1)\n 1 ÷ 2 = 0  (қалдық 1)\nСоңынан оқимыз: 25₁₀ = 11001₂\n\nМысал 2 (16 → 2): A5₁₆ → A=1010, 5=0101 → 10100101₂",
       "qAudio": "audio/qa/q10_1_q.mp3",
       "aAudio": "audio/qa/q10_1_a.mp3",
-      "qDuration": 7.104,
-      "aDuration": 41.664
+      "qDuration": 7.04,
+      "aDuration": 45.05
     },
     "q05_2": {
       "id": "q05_2",
@@ -1092,7 +1092,7 @@
       "example": "CMD командалары:\nDIR          → толық тізім (күні, уақыты, көлемі, аты)\nDIR /W       → қысқаша (кең формат, тек атаулар бағанмен)\nDIR /P       → беттеп шығару (экран толғанда кідіреді)\nDIR /B       → ең қысқа (артық мәліметсіз тек аты)\nDIR /S       → ішкі бумалармен бірге толық",
       "qAudio": "audio/qa/q05_2_q.mp3",
       "aAudio": "audio/qa/q05_2_a.mp3",
-      "qDuration": 4.584,
+      "qDuration": 4.69,
       "aDuration": 42.33
     },
     "q09_1": {
@@ -1112,8 +1112,8 @@
       "example": "Терудің алтын ережесі:\n• Тыныс белгісінің АЛДЫНА бос орын қойылмайды, СОҢЫНА 1 бос орын қойылады.\n• Абзац соңында ғана Enter басылады (жол соңында автоматты көшеді).\n• Қысқа жолдар: Ctrl+C (көшіру), Ctrl+V (қою), Ctrl+Z (болдырмау), Ctrl+S (сақтау).",
       "qAudio": "audio/qa/q09_1_q.mp3",
       "aAudio": "audio/qa/q09_1_a.mp3",
-      "qDuration": 4.752,
-      "aDuration": 38.472
+      "qDuration": 4.6,
+      "aDuration": 43.6
     },
     "q14_2": {
       "id": "q14_2",
@@ -1133,8 +1133,8 @@
       "example": "Алгоритм:\n1. Вставка → Таблица → баған × жол таңдау.\n2. Ұяшық ішінде Tab — келесі ұяшыққа өту (соңғы ұяшықта жаңа жол қосады).\n3. Контекстік мәзір (оң батырма) → Объединить ячейки / Добавить строку.",
       "qAudio": "audio/qa/q14_2_q.mp3",
       "aAudio": "audio/qa/q14_2_a.mp3",
-      "qDuration": 5.184,
-      "aDuration": 38.976
+      "qDuration": 5.82,
+      "aDuration": 38.98
     },
     "q08_1": {
       "id": "q08_1",
@@ -1154,8 +1154,8 @@
       "example": "Мысал (Дүкен чегі):\nA2: Нан | B2 (Баға): 150 | C2 (Саны): 2 | D2 (Сома): =B2*C2\nЖалпы жиынтық: =SUM(D2:D10)",
       "qAudio": "audio/qa/q08_1_q.mp3",
       "aAudio": "audio/qa/q08_1_a.mp3",
-      "qDuration": 4.752,
-      "aDuration": 38.616
+      "qDuration": 4.36,
+      "aDuration": 42.89
     },
     "q18_1": {
       "id": "q18_1",
@@ -1174,8 +1174,8 @@
       "example": "=SUM(B2:B10) — қосынды\n=AVERAGE(B2:B10) — орташа балл\n=IF(B2>=50; \"Өтті\"; \"Өтпеді\") — шартты функция\nДиаграмма: Дөңгелек = пайыздық үлес, Гистограмма = салыстыру, График = өзгеріс.",
       "qAudio": "audio/qa/q18_1_q.mp3",
       "aAudio": "audio/qa/q18_1_a.mp3",
-      "qDuration": 6.936,
-      "aDuration": 45.024
+      "qDuration": 6.84,
+      "aDuration": 43.22
     },
     "q15_1": {
       "id": "q15_1",
@@ -1195,8 +1195,8 @@
       "example": "Іздеу мысалы:\n\"алгоритм қасиеттері\" filetype:pdf — нақты PDF оқулық табу.\nHTTPS-тегі 'S' (Secure) — дерек шифрланатынын білдіреді.",
       "qAudio": "audio/qa/q15_1_q.mp3",
       "aAudio": "audio/qa/q15_1_a.mp3",
-      "qDuration": 4.224,
-      "aDuration": 40.296
+      "qDuration": 3.34,
+      "aDuration": 40.91
     },
     "q04_2": {
       "id": "q04_2",
@@ -1217,8 +1217,8 @@
       "example": "Цифрларды жатта:\n• 1 компьютерге аудан: ≥ 4.5–6 м²\n• Көзден экранға дейін: 60–70 см\n• Температура: 19–21°C\n• Үздіксіз ПК жұмысы: бастауыш 15 мин, орта 20–25 мин, жоғары 30 мин.",
       "qAudio": "audio/qa/q04_2_q.mp3",
       "aAudio": "audio/qa/q04_2_a.mp3",
-      "qDuration": 5.496,
-      "aDuration": 40.944
+      "qDuration": 5.77,
+      "aDuration": 40.73
     },
     "q21_1": {
       "id": "q21_1",
@@ -1238,7 +1238,7 @@
       "example": "Төтенше жағдай алгоритмі:\n1. Өз бетімен жөндеме!\n2. Дереу мұғалімге айт!\n3. Электр қалқанынан токты өшір, тек көмірқышқылды өрт сөндіргіш қолдан (су құюға тыйым!).",
       "qAudio": "audio/qa/q21_1_q.mp3",
       "aAudio": "audio/qa/q21_1_a.mp3",
-      "qDuration": 4.656,
+      "qDuration": 3.97,
       "aDuration": 41.49
     },
     "q06_1": {
@@ -1259,8 +1259,8 @@
       "example": "Қорытынды баға формуласы (мектепте):\nТоқсандық баға = ҚБ (25%) + БЖБ (25%) + ТЖБ (50%).",
       "qAudio": "audio/qa/q06_1_q.mp3",
       "aAudio": "audio/qa/q06_1_a.mp3",
-      "qDuration": 8.472,
-      "aDuration": 44.328
+      "qDuration": 9.56,
+      "aDuration": 45.25
     },
     "q22_2": {
       "id": "q22_2",
@@ -1280,8 +1280,8 @@
       "example": "БЖБ тапсырмасы мен дескрипторы (үлгі):\nТапсырма: .docx, .png, .mp4 файлдарын типіне қарай жіктеңіз.\n• Дескриптор 1: мәтіндік файлды (.docx) дұрыс анықтайды — 1 балл\n• Дескриптор 2: графикалық файлды (.png) дұрыс анықтайды — 1 балл\n• Дескриптор 3: бейне файлды (.mp4) дұрыс анықтайды — 1 балл",
       "qAudio": "audio/qa/q22_2_q.mp3",
       "aAudio": "audio/qa/q22_2_a.mp3",
-      "qDuration": 5.328,
-      "aDuration": 40.896
+      "qDuration": 5.12,
+      "aDuration": 40.29
     },
     "q23_2": {
       "id": "q23_2",
@@ -1301,8 +1301,8 @@
       "example": "ТЖБ құрылымы (15 балл, 40 мин):\n• 1–3 тапсырма (КТБ): Ақпарат түрлері, ҚТ — 3 балл\n• 4–6 тапсырма (ҚЖ): Құрылғыларды топтау, файл жолы, байт→бит — 7 балл\n• 7 тапсырма (ТЖ): Қауіпсіздік/алгоритмдік есепті толық негіздеу — 5 балл",
       "qAudio": "audio/qa/q23_2_q.mp3",
       "aAudio": "audio/qa/q23_2_a.mp3",
-      "qDuration": 6.84,
-      "aDuration": 39.48
+      "qDuration": 6.71,
+      "aDuration": 38.47
     },
     "q24_1": {
       "id": "q24_1",
@@ -1322,8 +1322,8 @@
       "example": "Практикалық БЖБ дескрипторлары (Мысал — «Табиғат» слайды):\n1. Слайд тақырыбын жазады — 1 балл\n2. Мәтін қаріпі мен түсін пішімдейді — 1 балл\n3. Тақырыпқа сай сурет кірістіреді — 1 балл\n4. Слайдқа дизайн/фон таңдайды — 1 балл",
       "qAudio": "audio/qa/q24_1_q.mp3",
       "aAudio": "audio/qa/q24_1_a.mp3",
-      "qDuration": 5.28,
-      "aDuration": 41.808
+      "qDuration": 5.52,
+      "aDuration": 43.14
     },
     "q03_2": {
       "id": "q03_2",
@@ -1342,8 +1342,8 @@
       "example": "Информатика сабағында ерекше тексерілетін 3 нәрсе:\n1. Теория мен ПК практикасының теңгерімі.\n2. Санитарлық норма (көз жаттығуы, уақыт шегі) мен ҚТ.\n3. Әр оқушының дербес компьютерде тапсырманы орындау нәтижесі.",
       "qAudio": "audio/qa/q03_2_q.mp3",
       "aAudio": "audio/qa/q03_2_a.mp3",
-      "qDuration": 5.904,
-      "aDuration": 43.944
+      "qDuration": 6.05,
+      "aDuration": 43.86
     },
     "q09_2": {
       "id": "q09_2",
@@ -1364,8 +1364,8 @@
       "example": "ҚМЖ кесте бағандары (ҚР БҒМ №130 бұйрық):\n| Сабақ кезеңі / уақыты | Педагог әрекеті | Оқушы әрекеті | Бағалау | Ресурстар |",
       "qAudio": "audio/qa/q09_2_q.mp3",
       "aAudio": "audio/qa/q09_2_a.mp3",
-      "qDuration": 4.656,
-      "aDuration": 46.704
+      "qDuration": 4.67,
+      "aDuration": 48.29
     },
     "q13_1": {
       "id": "q13_1",
@@ -1385,8 +1385,8 @@
       "example": "Жоспарлау тізбегі:\nМЖМБС → Үлгілік оқу бағдарламасы → КТЖ (жылдық) → ҚМЖ (әр сабақ).",
       "qAudio": "audio/qa/q13_1_q.mp3",
       "aAudio": "audio/qa/q13_1_a.mp3",
-      "qDuration": 6.504,
-      "aDuration": 43.896
+      "qDuration": 5.76,
+      "aDuration": 42.11
     },
     "q19_1": {
       "id": "q19_1",
@@ -1406,8 +1406,8 @@
       "example": "Сынып бойынша ПҚ картасы:\n• 1–4 сынып: Paint, WordPad/Word, PowerPoint, Scratch\n• 5–7 сынып: Scratch, Python (база), Inkscape/GIMP, Excel\n• 8–11 сынып: Python, HTML/CSS/JS, SQL/Access, Blender/3D, Arduino/Робототехника",
       "qAudio": "audio/qa/q19_1_q.mp3",
       "aAudio": "audio/qa/q19_1_a.mp3",
-      "qDuration": 7.344,
-      "aDuration": 46.728
+      "qDuration": 7.67,
+      "aDuration": 44.3
     },
     "q20_2": {
       "id": "q20_2",
@@ -1426,8 +1426,8 @@
       "example": "Информатикада ең тиімді тізбек:\n«Көрсету (демонстрация, 5 мин) → Бірге жасау (репродуктивті, 10 мин) → Өз бетімен есеп/жоба (ізденіс, 15 мин)».",
       "qAudio": "audio/qa/q20_2_q.mp3",
       "aAudio": "audio/qa/q20_2_a.mp3",
-      "qDuration": 4.488,
-      "aDuration": 39.912
+      "qDuration": 4.04,
+      "aDuration": 42.69
     },
     "q22_1": {
       "id": "q22_1",
@@ -1445,8 +1445,8 @@
       "example": "Мысал: Бастауышта — ойын және көрнекі әдіс басым; 7–9 сыныпта — проблемалық және практикалық; 10–11 сыныпта — жобалық-зерттеушілік және аралас оқыту.",
       "qAudio": "audio/qa/q22_1_q.mp3",
       "aAudio": "audio/qa/q22_1_a.mp3",
-      "qDuration": 4.68,
-      "aDuration": 40.992
+      "qDuration": 4.24,
+      "aDuration": 48.43
     },
     "q08_2": {
       "id": "q08_2",
@@ -1465,8 +1465,8 @@
       "example": "Түйін:\n• Ғылым мақсаты = жаңа алгоритм, ЖИ, аппарат жасау.\n• Пән мақсаты = оқушыны ақпараттық қоғамда тиімді әрі қауіпсіз өмір сүруге дайындау.",
       "qAudio": "audio/qa/q08_2_q.mp3",
       "aAudio": "audio/qa/q08_2_a.mp3",
-      "qDuration": 5.208,
-      "aDuration": 39.312
+      "qDuration": 5.26,
+      "aDuration": 42.89
     },
     "q24_2": {
       "id": "q24_2",
@@ -1485,8 +1485,8 @@
       "example": "Қысқа формула:\nМақсат = Цифрлық сауаттылық + Есептеуіш ойлау + Ақпараттық мәдениет.",
       "qAudio": "audio/qa/q24_2_q.mp3",
       "aAudio": "audio/qa/q24_2_a.mp3",
-      "qDuration": 5.976,
-      "aDuration": 39.336
+      "qDuration": 6.28,
+      "aDuration": 42.22
     },
     "q14_1": {
       "id": "q14_1",
@@ -1505,8 +1505,8 @@
       "example": "Спираль мысалы (Алгоритмдеу):\n5-сынып: Scratch → 6-сынып: Python (сызықтық) → 7-сынып: Тармақталу → 8-сынып: Циклдер → 9-сынып: Массивтер мен ойын жасау.",
       "qAudio": "audio/qa/q14_1_q.mp3",
       "aAudio": "audio/qa/q14_1_a.mp3",
-      "qDuration": 5.256,
-      "aDuration": 41.208
+      "qDuration": 5.88,
+      "aDuration": 44.58
     },
     "q20_1": {
       "id": "q20_1",
@@ -1526,8 +1526,8 @@
       "example": "Бастауыш сабақ құрылымы (45 мин):\n10 мин (ойын/теория) → 15 мин (ПК практикасы) → 3 мин (көз жаттығуы) → 12 мин (бекіту/жұптық ойын) → 5 мин (рефлексия).",
       "qAudio": "audio/qa/q20_1_q.mp3",
       "aAudio": "audio/qa/q20_1_a.mp3",
-      "qDuration": 5.88,
-      "aDuration": 38.352
+      "qDuration": 6.71,
+      "aDuration": 39.8
     },
     "q25_1": {
       "id": "q25_1",
@@ -1547,8 +1547,8 @@
       "example": "Салыстыру түйіні:\n• Логикалық курс = ойлау күшті, ПК жоқ.\n• Таза АКТ курс = ПК бар, кодтау жоқ.\n• ҚР «Цифрлық сауаттылық» = баланс (АКТ + Scratch + Робототехника + Қауіпсіздік).",
       "qAudio": "audio/qa/q25_1_q.mp3",
       "aAudio": "audio/qa/q25_1_a.mp3",
-      "qDuration": 5.856,
-      "aDuration": 41.904
+      "qDuration": 6.28,
+      "aDuration": 42.84
     },
     "q02_1": {
       "id": "q02_1",
@@ -1568,8 +1568,8 @@
       "example": "Мысал қайшылық:\n• Талап: оқушылар Python-да алгоритм құра білуі керек.\n• Нақты жағдай: сағат аз, дайын интерактивті тапсырма жеткіліксіз.\n• Шешім: цифрлық тренажёр мен сараланған әдістеме енгізу.",
       "qAudio": "audio/qa/q02_1_q.mp3",
       "aAudio": "audio/qa/q02_1_a.mp3",
-      "qDuration": 5.904,
-      "aDuration": 40.08
+      "qDuration": 5.8,
+      "aDuration": 44.8
     },
     "q02_2": {
       "id": "q02_2",
@@ -1589,8 +1589,8 @@
       "example": "Нақты тәжірибе мысалдары:\n• Программалау: Stepik / PythonTutor (қадамдап визуализация).\n• Электроника/Желі: Tinkercad, Packet Tracer.\n• Топтық жоба: Google Docs + Canva + Kahoot.",
       "qAudio": "audio/qa/q02_2_q.mp3",
       "aAudio": "audio/qa/q02_2_a.mp3",
-      "qDuration": 6.72,
-      "aDuration": 40.608
+      "qDuration": 7.53,
+      "aDuration": 43.53
     },
     "q04_1": {
       "id": "q04_1",
@@ -1610,8 +1610,8 @@
       "example": "1 сабақтағы Д-Ү-Б тізбегі:\n• 5 мин — Демонстрациялық (анимация/презентация)\n• 12 мин — Үйретуші тренажёр (жаттығу)\n• 5 мин — Бақылаушы тест (Kahoot / Google Forms)",
       "qAudio": "audio/qa/q04_1_q.mp3",
       "aAudio": "audio/qa/q04_1_a.mp3",
-      "qDuration": 10.2,
-      "aDuration": 48.12
+      "qDuration": 10.77,
+      "aDuration": 52.34
     },
     "q05_1": {
       "id": "q05_1",
@@ -1630,8 +1630,8 @@
       "example": "Эргономикалық талап (қосымша плюс):\nКөзді шаршатпайтын түс үйлесімі, оңай навигация (кез келген бетке 2 шертуде жету), дыбысты өшіру/қосу мүмкіндігі.",
       "qAudio": "audio/qa/q05_1_q.mp3",
       "aAudio": "audio/qa/q05_1_a.mp3",
-      "qDuration": 7.632,
-      "aDuration": 43.944
+      "qDuration": 8.5,
+      "aDuration": 49.4
     },
     "q11_2": {
       "id": "q11_2",
@@ -1651,8 +1651,8 @@
       "example": "Сабақта ЭО қолдану тәсілдері:\n1. Жаңа тақырып — интерактивті бейне/схема көрсету.\n2. Жеке жұмыс — глоссарий мен тренажёр орындау.\n3. Үй жұмысы — қайталау және өзін-өзі тестілеу.",
       "qAudio": "audio/qa/q11_2_q.mp3",
       "aAudio": "audio/qa/q11_2_a.mp3",
-      "qDuration": 7.008,
-      "aDuration": 44.376
+      "qDuration": 7.94,
+      "aDuration": 42.39
     },
     "q06_2": {
       "id": "q06_2",
@@ -1671,8 +1671,8 @@
       "example": "Факультатив қорытындысы:\nӘр оқушы жыл соңында нақты IT-өнім (шағын сайт, ойын, бот не 3D-модель) қорғайды.",
       "qAudio": "audio/qa/q06_2_q.mp3",
       "aAudio": "audio/qa/q06_2_a.mp3",
-      "qDuration": 6.216,
-      "aDuration": 37.944
+      "qDuration": 6.23,
+      "aDuration": 45.25
     },
     "q07_2": {
       "id": "q07_2",
@@ -1691,8 +1691,8 @@
       "example": "Базалық vs Тереңдетілген:\n• Базалық: цикл, массив, қарапайым Excel.\n• Тереңдетілген: рекурсия, графтар, ООП, SQL сұраныстар, серверлік веб/бот, ЖИ модельдері.",
       "qAudio": "audio/qa/q07_2_q.mp3",
       "aAudio": "audio/qa/q07_2_a.mp3",
-      "qDuration": 6.264,
-      "aDuration": 44.04
+      "qDuration": 6.32,
+      "aDuration": 42.14
     },
     "q11_1": {
       "id": "q11_1",
@@ -1710,8 +1710,8 @@
       "example": "Айырмашылығы:\n• Үйірме — еркін шығармашылық (5–8 сынып).\n• Факультатив — жүйелі бағдарламалы курс (8–11 сынып).\n• Хакатон/Олимпиада — жарыстық формат.",
       "qAudio": "audio/qa/q11_1_q.mp3",
       "aAudio": "audio/qa/q11_1_a.mp3",
-      "qDuration": 4.752,
-      "aDuration": 39.312
+      "qDuration": 4.31,
+      "aDuration": 38.05
     },
     "q16_1": {
       "id": "q16_1",
@@ -1730,7 +1730,7 @@
       "example": "Курстың практикалық қорытындысы:\nОқушы іскерлік түйіндеме (Word), бюджет есебін (Excel), қорғау слайдын (PowerPoint) және бұлттық портфолио жасап тапсырады.",
       "qAudio": "audio/qa/q16_1_q.mp3",
       "aAudio": "audio/qa/q16_1_a.mp3",
-      "qDuration": 7.632,
+      "qDuration": 8.11,
       "aDuration": 46.536
     },
     "q21_2": {

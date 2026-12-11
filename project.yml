@@ -3,7 +3,6 @@ options:
   bundleIdPrefix: kz.enu.akt
   deploymentTarget:
     iOS: "16.0"
-  xcodeVersion: "16.0"
 settings:
   base:
     SWIFT_VERSION: "5.0"
@@ -16,8 +15,6 @@ targets:
     type: application
     platform: iOS
     deploymentTarget: "16.0"
-    info:
-      path: AKTBiletter/Info.plist
     sources:
       - path: AKTBiletter
         excludes:
@@ -25,8 +22,11 @@ targets:
           - Info.plist
       - path: AKTBiletter/Resources
         type: folder
+        buildPhase: resources
     settings:
       base:
+        INFOPLIST_FILE: AKTBiletter/Info.plist
+        GENERATE_INFOPLIST_FILE: NO
         PRODUCT_BUNDLE_IDENTIFIER: kz.enu.akt.biletter
         PRODUCT_NAME: AKTBiletter
         MARKETING_VERSION: "1.0.0"

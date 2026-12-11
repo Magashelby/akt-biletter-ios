@@ -1,4 +1,5 @@
 import SwiftUI
+import UIKit
 
 // MARK: - Tab 2: Tickets (1–25)
 
@@ -69,11 +70,11 @@ struct TicketsListView: View {
                     .padding(.bottom, 32)
                 }
             }
-            .background(Color(.systemGroupedBackground))
+            .background(Color(uiColor: .systemGroupedBackground))
             .navigationTitle("Емтихан билеттері")
             .searchable(text: $searchText, prompt: "Билет № немесе сөз (Python, Excel, БЖБ...)")
             .toolbar {
-                ToolbarItem(placement: .topBarTrailing) {
+                ToolbarItem(placement: .navigationBarTrailing) {
                     ProgressBadgeView()
                 }
             }
@@ -104,7 +105,7 @@ struct TicketsListView: View {
                         .font(.caption2.weight(.bold))
                         .padding(.horizontal, 8)
                         .padding(.vertical, 3)
-                        .background(doneCount == 2 ? Color.green.opacity(0.15) : (doneCount == 1 ? Color.orange.opacity(0.15) : Color(.tertiarySystemFill)))
+                        .background(doneCount == 2 ? Color.green.opacity(0.15) : (doneCount == 1 ? Color.orange.opacity(0.15) : Color(uiColor: .tertiarySystemFill)))
                         .foregroundColor(doneCount == 2 ? .green : (doneCount == 1 ? .orange : .secondary))
                         .clipShape(Capsule())
                 }
@@ -113,7 +114,7 @@ struct TicketsListView: View {
                 questionPreviewLine(num: "2.", text: ticket.q2Text ?? qa2?.question ?? "", color: b2Color, dupOf: ticket.q2DupOf)
             }
             .padding(14)
-            .background(Color(.systemBackground))
+            .background(Color(uiColor: .systemBackground))
             .clipShape(RoundedRectangle(cornerRadius: 16, style: .continuous))
         }
         .buttonStyle(.plain)
@@ -171,7 +172,7 @@ struct TicketDetailSheet: View {
                                     .font(.subheadline.weight(.semibold))
                                     .frame(maxWidth: .infinity)
                                     .padding(.vertical, 12)
-                                    .background(Color(.secondarySystemFill))
+                                    .background(Color(uiColor: .secondarySystemFill))
                                     .clipShape(Capsule())
                             }
                             Button {
@@ -182,7 +183,7 @@ struct TicketDetailSheet: View {
                                     .font(.subheadline.weight(.semibold))
                                     .frame(maxWidth: .infinity)
                                     .padding(.vertical, 12)
-                                    .background(Color(.secondarySystemFill))
+                                    .background(Color(uiColor: .secondarySystemFill))
                                     .clipShape(Capsule())
                             }
                         }
@@ -191,11 +192,11 @@ struct TicketDetailSheet: View {
                     .padding(16)
                 }
             }
-            .background(Color(.systemGroupedBackground))
+            .background(Color(uiColor: .systemGroupedBackground))
             .navigationTitle("№ \(currentNum) Емтихан билеті")
             .navigationBarTitleDisplayMode(.inline)
             .toolbar {
-                ToolbarItem(placement: .topBarTrailing) {
+                ToolbarItem(placement: .navigationBarTrailing) {
                     Button("Жабу") { dismiss() }
                         .font(.body.weight(.semibold))
                 }
@@ -214,11 +215,11 @@ struct SingleQASheet: View {
                 QADetailCard(qa: qa, label: "Билет №\(qa.tickets.joined(separator: ", "))", dupOf: nil)
                     .padding(16)
             }
-            .background(Color(.systemGroupedBackground))
+            .background(Color(uiColor: .systemGroupedBackground))
             .navigationTitle("Билет №\(qa.tickets.joined(separator: ", "))")
             .navigationBarTitleDisplayMode(.inline)
             .toolbar {
-                ToolbarItem(placement: .topBarTrailing) {
+                ToolbarItem(placement: .navigationBarTrailing) {
                     Button("Жабу") { dismiss() }
                         .font(.body.weight(.semibold))
                 }
@@ -284,7 +285,7 @@ struct QADetailCard: View {
                         .font(.caption.weight(.bold))
                         .padding(.horizontal, 12)
                         .padding(.vertical, 8)
-                        .background(Color(.secondarySystemFill))
+                        .background(Color(uiColor: .secondarySystemFill))
                         .clipShape(Capsule())
                     }
 
@@ -321,7 +322,7 @@ struct QADetailCard: View {
             AnswerBodyView(qa: qa)
         }
         .padding(16)
-        .background(Color(.systemBackground))
+        .background(Color(uiColor: .systemBackground))
         .clipShape(RoundedRectangle(cornerRadius: 20, style: .continuous))
     }
 }
@@ -355,10 +356,10 @@ struct BlocksOverviewView: View {
                 .padding(.top, 10)
                 .padding(.bottom, 32)
             }
-            .background(Color(.systemGroupedBackground))
+            .background(Color(uiColor: .systemGroupedBackground))
             .navigationTitle("9 Негізгі блок")
             .toolbar {
-                ToolbarItem(placement: .topBarTrailing) {
+                ToolbarItem(placement: .navigationBarTrailing) {
                     ProgressBadgeView()
                 }
             }
@@ -415,7 +416,7 @@ struct BlocksOverviewView: View {
                     }
                     .padding(10)
                     .frame(maxWidth: .infinity, alignment: .leading)
-                    .background(Color(.systemBackground))
+                    .background(Color(uiColor: .systemBackground))
                     .clipShape(RoundedRectangle(cornerRadius: 12, style: .continuous))
                 }
             }
@@ -515,7 +516,7 @@ struct BlocksOverviewView: View {
                                     Image(systemName: "headphones")
                                         .font(.footnote.weight(.semibold))
                                         .frame(width: 34, height: 34)
-                                        .background(Color(.secondarySystemFill))
+                                        .background(Color(uiColor: .secondarySystemFill))
                                         .clipShape(Circle())
                                 }
                                 .buttonStyle(.plain)
@@ -530,7 +531,7 @@ struct BlocksOverviewView: View {
                 .padding(14)
             }
         }
-        .background(Color(.systemBackground))
+        .background(Color(uiColor: .systemBackground))
         .clipShape(RoundedRectangle(cornerRadius: 16, style: .continuous))
     }
 }
@@ -572,7 +573,7 @@ struct FlashcardsView: View {
                         }
                         .padding(32)
                         .frame(maxWidth: .infinity)
-                        .background(Color(.systemBackground))
+                        .background(Color(uiColor: .systemBackground))
                         .clipShape(RoundedRectangle(cornerRadius: 22, style: .continuous))
                     }
                 }
@@ -580,10 +581,10 @@ struct FlashcardsView: View {
                 .padding(.top, 10)
                 .padding(.bottom, 32)
             }
-            .background(Color(.systemGroupedBackground))
+            .background(Color(uiColor: .systemGroupedBackground))
             .navigationTitle("Карточки")
             .toolbar {
-                ToolbarItem(placement: .topBarTrailing) {
+                ToolbarItem(placement: .navigationBarTrailing) {
                     ProgressBadgeView()
                 }
             }
@@ -617,7 +618,7 @@ struct FlashcardsView: View {
         .font(.caption.weight(.bold))
         .padding(.horizontal, 12)
         .padding(.vertical, 8)
-        .background(active ? Color(hex: "#0A84FF") : Color(.systemBackground))
+        .background(active ? Color(hex: "#0A84FF") : Color(uiColor: .systemBackground))
         .foregroundColor(active ? .white : .secondary)
         .clipShape(Capsule())
         .buttonStyle(.plain)
@@ -649,7 +650,7 @@ struct FlashcardsView: View {
                         .font(.caption.weight(.bold))
                         .padding(.horizontal, 12)
                         .padding(.vertical, 8)
-                        .background(Color(.secondarySystemFill))
+                        .background(Color(uiColor: .secondarySystemFill))
                         .clipShape(Capsule())
                 }
                 Button {
@@ -723,7 +724,7 @@ struct FlashcardsView: View {
             }
         }
         .padding(18)
-        .background(Color(.systemBackground))
+        .background(Color(uiColor: .systemBackground))
         .clipShape(RoundedRectangle(cornerRadius: 22, style: .continuous))
     }
 

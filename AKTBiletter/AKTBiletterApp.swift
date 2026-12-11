@@ -1,4 +1,5 @@
 import SwiftUI
+import UIKit
 
 @main
 struct AKTBiletterApp: App {
@@ -112,7 +113,7 @@ struct MiniPlayerOverlay: View {
                 Image(systemName: audio.isPlaying ? "pause.fill" : "play.fill")
                     .font(.subheadline.weight(.bold))
                     .frame(width: 34, height: 34)
-                    .background(Color(.secondarySystemFill))
+                    .background(Color(uiColor: .secondarySystemFill))
                     .clipShape(Circle())
             }
             .buttonStyle(.plain)
@@ -121,7 +122,7 @@ struct MiniPlayerOverlay: View {
                 Image(systemName: "forward.end.fill")
                     .font(.caption.weight(.bold))
                     .frame(width: 32, height: 32)
-                    .background(Color(.secondarySystemFill))
+                    .background(Color(uiColor: .secondarySystemFill))
                     .clipShape(Circle())
             }
             .buttonStyle(.plain)

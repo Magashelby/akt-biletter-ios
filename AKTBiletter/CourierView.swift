@@ -1,4 +1,5 @@
 import SwiftUI
+import UIKit
 
 struct CourierView: View {
     @EnvironmentObject var store: ExamStore
@@ -28,11 +29,11 @@ struct CourierView: View {
                 .padding(.top, 10)
                 .padding(.bottom, 32)
             }
-            .background(Color(.systemGroupedBackground))
+            .background(Color(uiColor: .systemGroupedBackground))
             .navigationTitle("Курьер режимі")
             .navigationBarTitleDisplayMode(.large)
             .toolbar {
-                ToolbarItem(placement: .topBarTrailing) {
+                ToolbarItem(placement: .navigationBarTrailing) {
                     HStack(spacing: 10) {
                         ProgressBadgeView()
                         Button(action: { store.cycleTheme() }) {
@@ -53,6 +54,17 @@ struct CourierView: View {
         case .system: return "circle.lefthalf.filled"
         case .dark: return "moon.fill"
         case .light: return "sun.max.fill"
+        }
+    }
+
+    private func rateLabel(_ r: Float) -> String {
+        switch r {
+        case 0.85: return "0.85×"
+        case 1.0:  return "1×"
+        case 1.15: return "1.15×"
+        case 1.25: return "1.25×"
+        case 1.5:  return "1.5×"
+        default:   return String(format: "%.2f×", r)
         }
     }
 
@@ -137,7 +149,7 @@ struct CourierView: View {
                         .foregroundColor(.secondary)
                         .padding(.horizontal, 8)
                         .padding(.vertical, 3)
-                        .background(Color(.tertiarySystemFill))
+                        .background(Color(uiColor: .tertiarySystemFill))
                         .clipShape(RoundedRectangle(cornerRadius: 6, style: .continuous))
                 }
             }
@@ -158,7 +170,7 @@ struct CourierView: View {
                     .font(.caption.weight(.bold))
                     .padding(.horizontal, 10)
                     .padding(.vertical, 5)
-                    .background(Color(.secondarySystemFill))
+                    .background(Color(uiColor: .secondarySystemFill))
                     .clipShape(Capsule())
                 }
 
@@ -168,7 +180,7 @@ struct CourierView: View {
                     .allowsHitTesting(!shouldHide)
             }
             .padding(12)
-            .background(Color(.secondarySystemGroupedBackground))
+            .background(Color(uiColor: .secondarySystemGroupedBackground))
             .clipShape(RoundedRectangle(cornerRadius: 14, style: .continuous))
 
             // Scrubber
@@ -211,7 +223,7 @@ struct CourierView: View {
                     Image(systemName: "backward.end.fill")
                         .font(.title3)
                         .frame(width: 48, height: 48)
-                        .background(Color(.secondarySystemFill))
+                        .background(Color(uiColor: .secondarySystemFill))
                         .clipShape(Circle())
                 }
 
@@ -220,7 +232,7 @@ struct CourierView: View {
                     Image(systemName: "gobackward.10")
                         .font(.title3.weight(.semibold))
                         .frame(width: 48, height: 48)
-                        .background(Color(.secondarySystemFill))
+                        .background(Color(uiColor: .secondarySystemFill))
                         .clipShape(Circle())
                 }
 
@@ -246,7 +258,7 @@ struct CourierView: View {
                     Image(systemName: "goforward.10")
                         .font(.title3.weight(.semibold))
                         .frame(width: 48, height: 48)
-                        .background(Color(.secondarySystemFill))
+                        .background(Color(uiColor: .secondarySystemFill))
                         .clipShape(Circle())
                 }
 
@@ -255,7 +267,7 @@ struct CourierView: View {
                     Image(systemName: "forward.end.fill")
                         .font(.title3)
                         .frame(width: 48, height: 48)
-                        .background(Color(.secondarySystemFill))
+                        .background(Color(uiColor: .secondarySystemFill))
                         .clipShape(Circle())
                 }
                 Spacer()
@@ -273,11 +285,11 @@ struct CourierView: View {
                         Button {
                             audio.setRate(r)
                         } label: {
-                            Text(r == 1.0 ? "1×" : String(format: "%.2g×", r))
+                            Text(rateLabel(r))
                                 .font(.caption2.weight(.bold))
                                 .padding(.horizontal, 8)
                                 .padding(.vertical, 6)
-                                .background(selected ? Color(.systemBackground) : Color.clear)
+                                .background(selected ? Color(uiColor: .systemBackground) : Color.clear)
                                 .foregroundColor(selected ? .primary : .secondary)
                                 .clipShape(Capsule())
                         }
@@ -285,7 +297,7 @@ struct CourierView: View {
                     }
                 }
                 .padding(3)
-                .background(Color(.secondarySystemFill))
+                .background(Color(uiColor: .secondarySystemFill))
                 .clipShape(Capsule())
 
                 Spacer()
@@ -305,7 +317,7 @@ struct CourierView: View {
             }
         }
         .padding(16)
-        .background(Color(.systemBackground))
+        .background(Color(uiColor: .systemBackground))
         .clipShape(RoundedRectangle(cornerRadius: 22, style: .continuous))
         .shadow(color: Color.black.opacity(0.05), radius: 10, y: 3)
     }
@@ -409,7 +421,7 @@ struct CourierView: View {
                             HStack(spacing: 10) {
                                 ZStack {
                                     Circle()
-                                        .fill(isDone ? Color.green : (isActive ? Color(hex: "#0A84FF") : Color(.tertiarySystemFill)))
+                                        .fill(isDone ? Color.green : (isActive ? Color(hex: "#0A84FF") : Color(uiColor: .tertiarySystemFill)))
                                         .frame(width: 26, height: 26)
                                     Text(isDone ? "✓" : "\(idx + 1)")
                                         .font(.caption2.weight(.bold))
@@ -427,7 +439,7 @@ struct CourierView: View {
                                     .monospacedDigit()
                             }
                             .padding(10)
-                            .background(isActive ? Color(hex: "#0A84FF").opacity(0.12) : Color(.secondarySystemGroupedBackground))
+                            .background(isActive ? Color(hex: "#0A84FF").opacity(0.12) : Color(uiColor: .secondarySystemGroupedBackground))
                             .clipShape(RoundedRectangle(cornerRadius: 12, style: .continuous))
                         }
                         .buttonStyle(.plain)
@@ -435,7 +447,7 @@ struct CourierView: View {
                 }
             }
             .padding(10)
-            .background(Color(.systemBackground))
+            .background(Color(uiColor: .systemBackground))
             .clipShape(RoundedRectangle(cornerRadius: 18, style: .continuous))
         }
     }
@@ -497,11 +509,11 @@ struct CourierView: View {
                             .font(.subheadline.weight(.bold))
                             .foregroundColor(isCurrent ? .white : .primary)
                             .frame(width: 36, height: 36)
-                            .background(isCurrent ? Color(hex: "#0A84FF") : Color(.secondarySystemFill))
+                            .background(isCurrent ? Color(hex: "#0A84FF") : Color(uiColor: .secondarySystemFill))
                             .clipShape(Circle())
                     }
                     .padding(12)
-                    .background(Color(.systemBackground))
+                    .background(Color(uiColor: .systemBackground))
                     .overlay(
                         RoundedRectangle(cornerRadius: 16, style: .continuous)
                             .stroke(isCurrent ? Color(hex: "#0A84FF") : Color.clear, lineWidth: 1.5)
