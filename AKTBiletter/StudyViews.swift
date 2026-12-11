@@ -18,27 +18,27 @@ struct TicketsListView: View {
     private var filteredTickets: [ExamTicket] {
         guard let ds = store.dataset else { return [] }
         let q = searchText.trimmingCharacters(in: .whitespacesAndNewlines).lowercased()
+        return ds.tickets.filter { matchesTicket($0, dataset: ds, query: q) }
+    }
 
-        return ds.tickets.filter { t in
-            let d1 = store.learnedIds.contains(t.q1)
-            let d2 = store.learnedIds.contains(t.q2)
-            let allDone = d1 && d2
-            if filter == .done && !allDone { return false }
-            if filter == .todo && allDone { return false }
-            if q.isEmpty { return true }
+    private func matchesTicket(_ t: ExamTicket, dataset ds: ExamDataset, query q: String) -> Bool {
+        let d1 = store.learnedIds.contains(t.q1)
+        let d2 = store.learnedIds.contains(t.q2)
+        let allDone = d1 && d2
+        if filter == .done && !allDone { return false }
+        if filter == .todo && allDone { return false }
+        if q.isEmpty { return true }
 
-            let qa1 = ds.qa[t.q1]
-            let qa2 = ds.qa[t.q2]
-            let hay = [
-                "билет \(t.num)", "\(t.num)",
-                t.q1Text ?? qa1?.question ?? "",
-                t.q2Text ?? qa2?.question ?? "",
-                qa1?.mnemonic ?? "", qa2?.mnemonic ?? "",
-                qa1?.bullets.joined(separator: " ") ?? "",
-                qa2?.bullets.joined(separator: " ") ?? "",
-            ].joined(separator: " ").lowercased()
-            return hay.contains(q)
-        }
+        let qa1 = ds.qa[t.q1]
+        let qa2 = ds.qa[t.q2]
+        var parts: [String] = ["билет \(t.num)", "\(t.num)"]
+        parts.append(t.q1Text ?? qa1?.question ?? "")
+        parts.append(t.q2Text ?? qa2?.question ?? "")
+        if let m1 = qa1?.mnemonic { parts.append(m1) }
+        if let m2 = qa2?.mnemonic { parts.append(m2) }
+        if let b1 = qa1?.bullets { parts.append(contentsOf: b1) }
+        if let b2 = qa2?.bullets { parts.append(contentsOf: b2) }
+        return parts.joined(separator: " ").lowercased().contains(q)
     }
 
     var body: some View {
@@ -121,19 +121,21 @@ struct TicketsListView: View {
     }
 
     private func questionPreviewLine(num: String, text: String, color: Color, dupOf: String?) -> some View {
-        HStack(alignment: .top, spacing: 8) {
+        let numText = Text(num + " ").bold()
+        let bodyText = Text(text)
+        let dupText: Text = dupOf.map {
+            Text("  [=\($0)]").foregroundColor(Color(hex: "#0A84FF")).font(.caption.bold())
+        } ?? Text("")
+
+        return HStack(alignment: .top, spacing: 8) {
             Circle()
                 .fill(color)
                 .frame(width: 7, height: 7)
                 .padding(.top, 6)
-            (
-                Text(num + " ").bold() +
-                Text(text) +
-                Text(dupOf != nil ? "  [=\(dupOf!)]" : "").foregroundColor(Color(hex: "#0A84FF")).font(.caption.bold())
-            )
-            .font(.footnote)
-            .foregroundColor(.primary)
-            .multilineTextAlignment(.leading)
+            (numText + bodyText + dupText)
+                .font(.footnote)
+                .foregroundColor(.primary)
+                .multilineTextAlignment(.leading)
         }
     }
 }
