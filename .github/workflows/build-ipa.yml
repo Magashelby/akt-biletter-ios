@@ -32,9 +32,13 @@ jobs:
           python3 scripts/assemble_blocks_ci.py
           ls -lh AKTBiletter/Resources/audio/blocks
 
-      - name: Select latest Xcode
+      - name: Select Xcode (prefer Xcode 16 for max ESign/iOS compatibility)
         run: |
-          XCODE_APP=$(ls -d /Applications/Xcode*.app | sort -V | tail -n 1)
+          ls -d /Applications/Xcode*.app
+          XCODE_APP=$(ls -d /Applications/Xcode_16*.app 2>/dev/null | sort -V | tail -n 1 || true)
+          if [ -z "$XCODE_APP" ]; then
+            XCODE_APP=$(ls -d /Applications/Xcode*.app | sort -V | tail -n 1)
+          fi
           echo "Using $XCODE_APP"
           sudo xcode-select -s "$XCODE_APP/Contents/Developer"
           xcodebuild -version
@@ -57,12 +61,15 @@ jobs:
             BUILD_DIR="$PWD/build" \
             build
 
-      - name: Package AKTBiletter-unsigned.ipa
+      - name: Package ESign-compatible AKTBiletter.ipa (with ad-hoc LC_CODE_SIGNATURE)
         run: |
           mkdir -p dist Payload
           cp -R build/Release-iphoneos/AKTBiletter.app Payload/
-          zip -qr dist/AKTBiletter-unsigned.ipa Payload
-          ls -lh dist/AKTBiletter-unsigned.ipa
+          # Add clean Apple ad-hoc signature so Mach-O has a valid LC_CODE_SIGNATURE + _CodeSignature template for ESign/Feather/AltStore/Sideloadly
+          codesign --force --deep --sign - --timestamp=none Payload/AKTBiletter.app
+          codesign --verify --verbose=2 Payload/AKTBiletter.app
+          zip -qr dist/AKTBiletter.ipa Payload
+          ls -lh dist/AKTBiletter.ipa
 
       - name: Sign IPA with Apple .p12 + .mobileprovision (if Secrets configured)
         env:
