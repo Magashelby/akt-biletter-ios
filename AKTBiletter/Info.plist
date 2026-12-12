@@ -3,7 +3,7 @@
 <plist version="1.0">
 <dict>
 	<key>CFBundleDevelopmentRegion</key>
-	<string>kk</string>
+	<string>en</string>
 	<key>CFBundleDisplayName</key>
 	<string>AKT Biletter</string>
 	<key>CFBundleExecutable</key>

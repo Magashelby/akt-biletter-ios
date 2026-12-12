@@ -7,6 +7,7 @@ DerivedData/
 *.mobileprovision
 api.txt
 .env
+AKTBiletter/BundleData/audio/
 AKTBiletter/Resources/audio/
 audio-bundle.zip
 _qa_chunks/

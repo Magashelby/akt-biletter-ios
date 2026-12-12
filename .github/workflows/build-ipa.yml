@@ -23,14 +23,14 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          mkdir -p AKTBiletter/Resources /tmp/qa_zips
+          mkdir -p AKTBiletter/BundleData /tmp/qa_zips
           gh release download audio-assets -p "qa_part_*.zip" -D /tmp/qa_zips
           for z in /tmp/qa_zips/qa_part_*.zip; do
-            unzip -qo "$z" -d AKTBiletter/Resources
+            unzip -qo "$z" -d AKTBiletter/BundleData
           done
-          echo "QA clips count: $(ls AKTBiletter/Resources/audio/qa/*.mp3 | wc -l)"
+          echo "QA clips count: $(ls AKTBiletter/BundleData/audio/qa/*.mp3 | wc -l)"
           python3 scripts/assemble_blocks_ci.py
-          ls -lh AKTBiletter/Resources/audio/blocks
+          ls -lh AKTBiletter/BundleData/audio/blocks
 
       - name: Select Xcode (prefer Xcode 16 for max ESign/iOS compatibility)
         run: |
@@ -46,7 +46,7 @@ jobs:
       - name: Generate Xcode project
         run: xcodegen generate
 
-      - name: Build iOS arm64 app (Release)
+      - name: Archive iOS arm64 app (Release)
         run: |
           xcodebuild \
             -project AKTBiletter.xcodeproj \
@@ -54,21 +54,24 @@ jobs:
             -configuration Release \
             -sdk iphoneos \
             -arch arm64 \
+            -archivePath "$PWD/build/AKTBiletter.xcarchive" \
             CODE_SIGNING_ALLOWED=NO \
             CODE_SIGNING_REQUIRED=NO \
             CODE_SIGN_IDENTITY="" \
             DEVELOPMENT_TEAM="" \
-            BUILD_DIR="$PWD/build" \
-            build
+            archive
 
-      - name: Package ESign-compatible AKTBiletter.ipa (with ad-hoc LC_CODE_SIGNATURE)
+      - name: Package ESign-compatible AKTBiletter.ipa (no reserved Resources dir)
         run: |
           mkdir -p dist Payload
-          cp -R build/Release-iphoneos/AKTBiletter.app Payload/
-          # Add clean Apple ad-hoc signature so Mach-O has a valid LC_CODE_SIGNATURE + _CodeSignature template for ESign/Feather/AltStore/Sideloadly
-          codesign --force --deep --sign - --timestamp=none Payload/AKTBiletter.app
+          cp -R build/AKTBiletter.xcarchive/Products/Applications/AKTBiletter.app Payload/
+          find Payload -name ".DS_Store" -delete
+          xattr -cr Payload/AKTBiletter.app
+          codesign --force --sign - --timestamp=none Payload/AKTBiletter.app
           codesign --verify --verbose=2 Payload/AKTBiletter.app
-          zip -qr dist/AKTBiletter.ipa Payload
+          plutil -p Payload/AKTBiletter.app/_CodeSignature/CodeResources | head -n 40
+          ls -la Payload/AKTBiletter.app/
+          ditto -c -k --sequesterRsrc --keepParent Payload dist/AKTBiletter.ipa
           ls -lh dist/AKTBiletter.ipa
 
       - name: Sign IPA with Apple .p12 + .mobileprovision (if Secrets configured)

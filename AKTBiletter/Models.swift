@@ -142,7 +142,7 @@ final class ExamStore: ObservableObject {
 
     nonisolated static func resourceURL(relativePath: String) -> URL? {
         guard let base = Bundle.main.resourceURL else { return nil }
-        let direct = base.appendingPathComponent("Resources").appendingPathComponent(relativePath)
+        let direct = base.appendingPathComponent("BundleData").appendingPathComponent(relativePath)
         if FileManager.default.fileExists(atPath: direct.path) {
             return direct
         }

@@ -10,7 +10,7 @@ import json
 import subprocess
 from pathlib import Path
 
-RES = Path("AKTBiletter/Resources")
+RES = Path("AKTBiletter/BundleData")
 QA_DIR = RES / "audio" / "qa"
 BLK_DIR = RES / "audio" / "blocks"
 TMP_DIR = Path("/tmp/akt_fx")

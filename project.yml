@@ -18,9 +18,9 @@ targets:
     sources:
       - path: AKTBiletter
         excludes:
-          - Resources
+          - BundleData
           - Info.plist
-      - path: AKTBiletter/Resources
+      - path: AKTBiletter/BundleData
         type: folder
         buildPhase: resources
     settings:
