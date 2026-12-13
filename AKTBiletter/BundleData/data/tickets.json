@@ -564,7 +564,7 @@
       "color": "#FF6B35",
       "shortTip": "Д-Ү-Б программалар, гипермәтін + интерактивтілік + дидактика",
       "audio": "audio/blocks/block_8.mp3",
-      "duration": 211.426,
+      "duration": 209.44,
       "qaIds": [
         "q04_1",
         "q05_1",
@@ -598,8 +598,8 @@
           "thinkStart": 156.2,
           "thinkEnd": 166.2,
           "aStart": 167.05,
-          "aEnd": 211.426,
-          "end": 211.426
+          "aEnd": 209.44,
+          "end": 209.44
         }
       ]
     },
@@ -611,7 +611,7 @@
       "color": "#32D74B",
       "shortTip": "Еріктілік, қызығушылық, 10–11 сынып бейіндік оқыту",
       "audio": "audio/blocks/block_9.mp3",
-      "duration": 302.868,
+      "duration": 308.15,
       "qaIds": [
         "q06_2",
         "q07_2",
@@ -623,52 +623,52 @@
         {
           "qaId": "q06_2",
           "qStart": 0.0,
-          "qEnd": 6.216,
-          "thinkStart": 7.066,
-          "thinkEnd": 17.066,
-          "aStart": 17.916,
-          "aEnd": 55.86,
-          "end": 57.36
+          "qEnd": 6.23,
+          "thinkStart": 7.08,
+          "thinkEnd": 17.08,
+          "aStart": 17.93,
+          "aEnd": 63.18,
+          "end": 64.68
         },
         {
           "qaId": "q07_2",
-          "qStart": 57.36,
-          "qEnd": 63.624,
-          "thinkStart": 64.474,
-          "thinkEnd": 74.474,
-          "aStart": 75.324,
-          "aEnd": 119.364,
-          "end": 120.864
+          "qStart": 64.68,
+          "qEnd": 71.0,
+          "thinkStart": 71.85,
+          "thinkEnd": 81.85,
+          "aStart": 82.7,
+          "aEnd": 124.84,
+          "end": 126.34
         },
         {
           "qaId": "q11_1",
-          "qStart": 120.864,
-          "qEnd": 125.616,
-          "thinkStart": 126.466,
-          "thinkEnd": 136.466,
-          "aStart": 137.316,
-          "aEnd": 176.628,
-          "end": 178.128
+          "qStart": 126.34,
+          "qEnd": 130.65,
+          "thinkStart": 131.5,
+          "thinkEnd": 141.5,
+          "aStart": 142.35,
+          "aEnd": 180.4,
+          "end": 181.9
         },
         {
           "qaId": "q16_1",
-          "qStart": 178.128,
-          "qEnd": 185.76,
-          "thinkStart": 186.61,
-          "thinkEnd": 196.61,
-          "aStart": 197.46,
-          "aEnd": 243.996,
-          "end": 245.496
+          "qStart": 181.9,
+          "qEnd": 190.01,
+          "thinkStart": 190.86,
+          "thinkEnd": 200.86,
+          "aStart": 201.71,
+          "aEnd": 248.4,
+          "end": 249.9
         },
         {
           "qaId": "q21_2",
-          "qStart": 245.496,
-          "qEnd": 252.456,
-          "thinkStart": 253.306,
-          "thinkEnd": 263.306,
-          "aStart": 264.156,
-          "aEnd": 302.868,
-          "end": 302.868
+          "qStart": 249.9,
+          "qEnd": 257.13,
+          "thinkStart": 257.98,
+          "thinkEnd": 267.98,
+          "aStart": 268.83,
+          "aEnd": 308.15,
+          "end": 308.15
         }
       ]
     }
@@ -1731,7 +1731,7 @@
       "qAudio": "audio/qa/q16_1_q.mp3",
       "aAudio": "audio/qa/q16_1_a.mp3",
       "qDuration": 8.11,
-      "aDuration": 46.536
+      "aDuration": 46.69
     },
     "q21_2": {
       "id": "q21_2",
@@ -1750,8 +1750,8 @@
       "example": "Сыныптан тыс жұмыс түрлері:\n• Бұқаралық: Информатика апталығы, КВН, «Қауіпсіз Интернет» акциясы.\n• Топтық: Робототехника үйірмесі, мектеп медиа-студиясы.\n• Жеке: Ғылыми жоба, олимпиада дайындығы.",
       "qAudio": "audio/qa/q21_2_q.mp3",
       "aAudio": "audio/qa/q21_2_a.mp3",
-      "qDuration": 6.96,
-      "aDuration": 38.712
+      "qDuration": 7.23,
+      "aDuration": 39.32
     }
   }
 }
